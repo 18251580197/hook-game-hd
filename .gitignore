@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+dist/
+build/
+*.spec
+*.egg-info/
+src/*/__pycache__/
+src/__pycache__/
